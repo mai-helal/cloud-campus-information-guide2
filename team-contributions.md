@@ -4,8 +4,20 @@
 
 | Team Member | GitHub Username | Responsibilities |
 |---|---|---|
-| Mai Abdrabo Abdelrashed mahros helal | mai-helal | Repository creation and project documentation. |
-| Nada Khaled Hassan | NadaKhaled400| Project objectives, target users, and benefits. |
+| Mai Abdrabo Abdelrashed mahros helal | mai-helal | - Created the GitHub repository.
+- Prepared the project README file.
+- Defined the project scope.
+- Created and managed the first two GitHub Issues.
+- Created the mai-updates branch.
+- Updated the project scope documentation.
+- Created a Pull Request.
+- Reviewed the teammate's Pull Request. |
+| Nada Khaled Hassan | NadaKhaled400| - Contributed to the project documentation.
+- Created the third and fourth GitHub Issues.
+- Created a separate GitHub branch.
+- Updated the team contributions documentation.
+- Created a Pull Request.
+- Reviewed Mai's Pull Request. |
 
 ## Collaboration
 
