@@ -12,3 +12,9 @@
 Both team members will contribute through separate branches, meaningful commits, and pull requests.
 
 Each member will review the other member's changes before merging them into the main branch.
+
+## Collaboration and Responsibilities
+
+Both team members contribute to the Cloud Campus Information Guide project through GitHub collaboration.
+
+The team uses separate branches, commits, pull requests, and peer reviews to organize and track contributions.
