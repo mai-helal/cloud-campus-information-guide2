@@ -25,7 +25,8 @@ Responsibilities:
 - Updated the team contributions documentation.
 - Created a Pull Request.
 - Reviewed Mai's Pull Request.
-
+- Participated in reviewing the final project documentation.
+- Helped verify the completed GitHub collaboration tasks.
 ## Collaboration
 
 Both team members collaborated using GitHub features, including Issues, Branches, Commits, Pull Requests, and Peer Reviews.
