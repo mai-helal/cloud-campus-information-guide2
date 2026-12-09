@@ -16,3 +16,8 @@ This project focuses on describing a cloud-based idea and practicing GitHub coll
 
 ## Expected Outcome
 A clear and organized proposal for a Cloud Campus Information Guide that improves access to university information.
+## Campus Information Categories
+- University buildings and locations.
+- Faculties and academic departments.
+- Classrooms and laboratories.
+- Student facilities and available services.
