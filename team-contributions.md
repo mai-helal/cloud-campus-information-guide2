@@ -5,7 +5,7 @@
 | Team Member | GitHub Username | Responsibilities |
 |---|---|---|
 | Mai Abdrabo Abdelrashed mahros helal | mai-helal | Repository creation and project documentation. |
-| Nada Khaled Hassan | NadaKhaled 400| Project objectives, target users, and benefits. |
+| Nada Khaled Hassan | NadaKhaled400| Project objectives, target users, and benefits. |
 
 ## Collaboration
 
